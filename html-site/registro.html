@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro | BioRaíz Market</title>
+</head>
+<body>
+    <header>
+        <img src="img/logo.svg" alt="Logotipo de BioRaíz Market: una hoja verde sobre una canasta amarilla" width="100" height="100">
+        <h1>BioRaíz Market</h1>
+        <p>Alimentos orgánicos y saludables, cerca de ti.</p>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="registro.html" aria-current="page">Registro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section aria-labelledby="crear-cuenta">
+            <h2 id="crear-cuenta">Regístrate en BioRaíz Market</h2>
+            <p>Completa este formulario simulado para indicarnos tus preferencias. Es una práctica estática y no crea cuentas ni almacena registros; utiliza únicamente datos ficticios.</p>
+            <form action="#" method="get">
+                <p>
+                    <label for="nombres">Nombres y apellidos:</label>
+                    <input type="text" id="nombres" name="nombres" autocomplete="name" required>
+                </p>
+                <p>
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" autocomplete="email" required>
+                </p>
+                <p>
+                    <label for="edad">Edad (18 a 100 años):</label>
+                    <input type="number" id="edad" name="edad" min="18" max="100">
+                </p>
+                <p>
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" autocomplete="tel">
+                </p>
+                <p>
+                    <label for="contrasena">Contraseña (mínimo 8 caracteres):</label>
+                    <input type="password" id="contrasena" name="contrasena" minlength="8" autocomplete="new-password" required>
+                </p>
+                <p>
+                    <label for="fecha-nacimiento">Fecha de nacimiento:</label>
+                    <input type="date" id="fecha-nacimiento" name="fecha-nacimiento">
+                </p>
+                <p>
+                    <label for="categoria">Categoría de interés:</label>
+                    <select id="categoria" name="categoria">
+                        <option value="">Selecciona una categoría</option>
+                        <option value="frutas-verduras">Frutas y verduras</option>
+                        <option value="cereales-granos">Cereales y granos</option>
+                        <option value="bebidas-snacks">Bebidas y snacks</option>
+                    </select>
+                </p>
+                <fieldset>
+                    <legend>Género (opcional)</legend>
+                    <input type="radio" id="genero-mujer" name="genero" value="mujer">
+                    <label for="genero-mujer">Mujer</label>
+                    <input type="radio" id="genero-hombre" name="genero" value="hombre">
+                    <label for="genero-hombre">Hombre</label>
+                    <input type="radio" id="genero-otro" name="genero" value="otro">
+                    <label for="genero-otro">Otro</label>
+                    <input type="radio" id="genero-no-indicar" name="genero" value="no-indicar">
+                    <label for="genero-no-indicar">Prefiero no indicar</label>
+                </fieldset>
+                <p>
+                    <label for="comentarios">Comentarios o preferencias:</label><br>
+                    <textarea id="comentarios" name="comentarios" rows="5" cols="40"></textarea>
+                </p>
+                <p>
+                    <input type="checkbox" id="terminos" name="terminos" required>
+                    <label for="terminos">Acepto los términos del registro simulado.</label>
+                </p>
+                <p>
+                    <button type="submit">Registrar</button>
+                    <button type="reset">Limpiar</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BioRaíz Market. Proyecto comercial ficticio del Grupo 3.</p>
+        <p><a href="contacto.html">¿Necesitas ayuda? Contáctanos</a></p>
+    </footer>
+</body>
+</html>
